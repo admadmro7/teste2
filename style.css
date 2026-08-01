@@ -1,0 +1,67 @@
+/* Configuração Geral da Página */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212; /* Fundo escuro moderno */
+    color: #ffffff; /* Texto branco para dar contraste */
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center; /* Centraliza o conteúdo */
+}
+
+/* Título Principal */
+h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Destaque do Texto (Mark) */
+mark {
+    background-color: #ff007f; /* Rosa neon chamativo */
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+/* Configuração das Imagens */
+img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 15px; /* Bordas arredondadas */
+    margin: 20px 0;
+    box-shadow: 0 4px 15px rgba(255, 0, 127, 0.3); /* Sombra neon leve */
+    transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar o mouse na imagem */
+img:hover {
+    transform: scale(1.05); /* Efeito de zoom */
+}
+
+/* Lista de Motivos */
+ul {
+    list-style: none; /* Remove as bolinhas padrão */
+    padding: 0;
+    margin: 30px auto;
+    text-align: left; /* Alinha o texto da lista à esquerda */
+    max-width: 400px;
+}
+
+li {
+    background-color: #1e1e1e; /* Fundo levemente mais claro que o body */
+    margin-bottom: 10px;
+    padding: 15px;
+    border-left: 5px solid #ff007f; /* Barra rosa na esquerda */
+    border-radius: 0 8px 8px 0;
+    font-size: 1.1rem;
+}
+
+/* Linha Divisória */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #ff007f, transparent);
+    margin: 40px 0;
+}
